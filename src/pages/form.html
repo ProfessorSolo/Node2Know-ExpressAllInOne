@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Skills Check-in</title>
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+
+  <body>
+    <div class="card">
+      <h1>Skills Check-in</h1>
+      <p>POST demo with proper labels + checkbox groups.</p>
+
+      <form method="POST" action="/form">
+        <div>
+          <label for="name">Name</label><br />
+          <input id="name" name="name" placeholder="Professor Solo" autocomplete="name" required />
+        </div>
+
+        <fieldset style="border: 1px solid #ddd; border-radius: 12px; padding: 12px; margin-top: 16px;">
+          <legend><strong>Skills acquired</strong></legend>
+
+          <p><strong>Node</strong></p>
+
+          <div>
+            <input id="skill-node-hello" type="checkbox" name="skills" value="node:hello-node" />
+            <label for="skill-node-hello">Hello Node (node + --watch)</label>
+          </div>
+
+          <div>
+            <input id="skill-node-core" type="checkbox" name="skills" value="node:core-modules" />
+            <label for="skill-node-core">Core Modules (fs/path/os)</label>
+          </div>
+
+          <div>
+            <input id="skill-node-http" type="checkbox" name="skills" value="node:http-server" />
+            <label for="skill-node-http">Basic HTTP Server</label>
+          </div>
+
+          <p style="margin-top: 12px;"><strong>Express</strong></p>
+
+          <div>
+            <input id="skill-express-routing" type="checkbox" name="skills" value="express:routing" />
+            <label for="skill-express-routing">Routing (GET)</label>
+          </div>
+
+          <div>
+            <input id="skill-express-params" type="checkbox" name="skills" value="express:params" />
+            <label for="skill-express-params">Named Params</label>
+          </div>
+
+          <div>
+            <input id="skill-express-query" type="checkbox" name="skills" value="express:query" />
+            <label for="skill-express-query">Query Strings</label>
+          </div>
+
+          <div>
+            <input id="skill-express-methods" type="checkbox" name="skills" value="express:methods" />
+            <label for="skill-express-methods">HTTP Methods</label>
+          </div>
+
+          <div>
+            <input id="skill-express-routers" type="checkbox" name="skills" value="express:routers" />
+            <label for="skill-express-routers">Routers + Base Paths</label>
+          </div>
+
+          <div>
+            <input id="skill-express-static" type="checkbox" name="skills" value="express:static" />
+            <label for="skill-express-static">Static Assets</label>
+          </div>
+
+          <div>
+            <input id="skill-express-morgan" type="checkbox" name="skills" value="express:morgan" />
+            <label for="skill-express-morgan">Logging with Morgan</label>
+          </div>
+        </fieldset>
+
+        <div style="margin-top: 16px;">
+          <button type="submit">Submit</button>
+        </div>
+      </form>
+
+      <p><a href="/">Back</a></p>
+    </div>
+  </body>
+</html>

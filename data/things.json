@@ -1,0 +1,28 @@
+{
+  "things": [
+    {
+      "id": "t1",
+      "name": "Turbo Encabulator",
+      "status": true,
+      "category": "hardware"
+    },
+    {
+      "id": "t2",
+      "name": "Flux Capacitor",
+      "status": true,
+      "category": "hardware"
+    },
+    {
+      "id": "t3",
+      "name": "Invisible Cloak",
+      "status": false,
+      "category": "prototype"
+    },
+    {
+      "id": "t4",
+      "name": "Cupholder Mk.II",
+      "status": true,
+      "category": "comfort"
+    }
+  ]
+}
